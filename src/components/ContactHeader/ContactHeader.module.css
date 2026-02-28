@@ -1,0 +1,36 @@
+.contact_section{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0 20px;
+}
+
+.contact_section h1{
+  font-size: 48px;
+  font-weight: 800;
+}
+
+.contact_section p{
+  font-size: 16px;
+  font-weight: 500;
+  color: black;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+/* Tablet */
+@media (max-width: 1024px){
+  .contact_section h1{
+    font-size: 36px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px){
+  .contact_section h1{
+    font-size: 28px;
+  }
+
+  .contact_section p{
+    font-size: 14px;
+  }
+}

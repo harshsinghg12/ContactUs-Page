@@ -1,0 +1,55 @@
+.primary_btn{
+  padding: 18px 10px;
+  background-color: black;
+  color: white;
+  min-width: 220px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.outline_btn{
+  padding: 18px 10px;
+  background-color: white;
+  color: black;
+  min-width: 220px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  justify-content: center;
+  width: 100%;
+  border: 1px solid black;
+  cursor: pointer;
+}
+
+
+/* ---------- Tablet ---------- */
+@media (max-width: 1024px){
+
+  .primary_btn,
+  .outline_btn{
+    min-width: 180px;
+    font-size: 15px;
+  }
+
+}
+
+
+/* ---------- Mobile ---------- */
+@media (max-width: 768px){
+
+  .primary_btn,
+  .outline_btn{
+    width: 100%;
+    min-width: unset;
+    font-size: 14px;
+    padding: 14px;
+  }
+
+}
